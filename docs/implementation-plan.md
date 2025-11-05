@@ -16,7 +16,7 @@ Reference: Tech Stack Document - Section 4 (Styling)
 Outcome: Tailwind CSS ready for use
 Step 1.3: Install Core Dependencies
 Action: Add required production dependencies
-bashCopynpm install jspdf @floating-ui/dom lucide-svelte
+bashCopynpm install jspdf @floating-ui/dom lucide-svelte svelvet uuid
 Reference: Tech Stack Document - Section 16 (Production Dependencies)
 Outcome: Essential libraries available
 Step 1.4: Set Up Project Structure
@@ -47,8 +47,8 @@ Action: Create auto-save manager with 2-minute intervals
 Reference: Backend Structure - Section 8.2 (Auto-save Manager)
 Outcome: Data loss prevention
 Phase 3: Canvas and Basic Interaction (Day 5-7)
-Step 3.1: Create Canvas Component
-Action: Build main canvas with pan/zoom capabilities
+Step 3.1: Create Canvas Component with Svelvet
+Action: Build main canvas using Svelvet's Canvas component with built-in pan/zoom capabilities
 Reference: App Flow Document - Section 3.3 (Canvas Navigation)
 Outcome: Interactive canvas workspace
 Step 3.2: Implement Grid System
